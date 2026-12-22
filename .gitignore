@@ -1,0 +1,26 @@
+# Maven build output
+target/
+
+# TestNG output
+test-output/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# skill
+.agents/
